@@ -1,0 +1,15 @@
+# Dependencies (skip if not using that engine)
+bailian-cli
+gh
+yt-dlp
+
+# Python packages (install via pip/uv)
+requests
+pyyaml
+feedparser
+
+# Optional: Camofox for social scraping
+# See references/camofox-platform-quirks.md
+
+# Optional: Tavily CLI
+# Install from https://github.com/tavily-ai/tavily-cli
